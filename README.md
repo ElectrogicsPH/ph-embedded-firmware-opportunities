@@ -6,7 +6,7 @@ A curated directory of companies and organizations in the Philippines offering o
 
 The Philippines list is the default ([index.html](index.html), [data.json](data.json)). A country menu on that page also loads the United Arab Emirates list from [data-uae.json](data-uae.json). Open `index.html?country=ae` to land on the UAE list. [uae.html](uae.html) redirects there. To add a country later, add a data file and one entry in the country list in `index.html`.
 
-**UAE edition last updated: Nov 20, 2026**
+**UAE edition last updated: Nov 28, 2026**
 
 ---
 
