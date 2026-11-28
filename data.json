@@ -214,6 +214,24 @@
     ]
   },
   {
+    "company": "Unified Microsystems",
+    "focus_area": "Embedded Systems, IoT",
+    "roles_or_projects": "Embedded Hardware & Firmware Engineer",
+    "website_or_linkedin": "https://www.unifiedmicro.systems/careers/696156000005039009/",
+    "section": "open",
+    "posting_url": "https://www.unifiedmicro.systems/careers/696156000005039009/",
+    "location": "Quezon City, NCR",
+    "posted": "2026-04-27",
+    "experience": "3+ years",
+    "tags": [
+      "Embedded C",
+      "FreeRTOS",
+      "MQTT",
+      "RS485",
+      "I2C/SPI/UART"
+    ]
+  },
+  {
     "company": "Accenture",
     "focus_area": "IT Consulting, Software Engineering, Embedded Systems",
     "roles_or_projects": "Embedded Java Software Developer",
