@@ -48,18 +48,6 @@
     "tags": ["C/C++", "RTOS", "FreeRTOS", "SPI/I2C/UART/CAN", "DO-178C"]
   },
   {
-    "company": "ADASI",
-    "focus_area": "Unmanned systems, aerospace embedded software",
-    "roles_or_projects": "Senior Embedded Software Engineer (733565322)",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733565322/",
-    "section": "open",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733565322/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-17",
-    "experience": "10-15 years",
-    "tags": ["embedded software", "unmanned systems", "HMI"]
-  },
-  {
     "company": "Advanced Concepts",
     "focus_area": "RF embedded software, defence communications",
     "roles_or_projects": "Senior Engineer (C&E) - RF Signal Processing Software",
@@ -70,6 +58,30 @@
     "posted": "2026-11-01",
     "experience": "8+ years",
     "tags": ["C/C++", "RTOS", "bare-metal", "Yocto", "Linux drivers"]
+  },
+  {
+    "company": "Advanced Concepts",
+    "focus_area": "FPGA firmware, defence imaging systems",
+    "roles_or_projects": "Senior Engineer FPGA/Firmware (E&E)",
+    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-FPGAFirmware-%28E&E%29-Abu/733682622/",
+    "section": "open",
+    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-FPGAFirmware-%28E&E%29-Abu/733682622/",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-11-27",
+    "experience": "8+ years",
+    "tags": ["VHDL", "FPGA", "Verilog", "Yocto", "C/C++"]
+  },
+  {
+    "company": "Alfa Laval",
+    "focus_area": "Sonihull ultrasonic antifouling, maritime embedded software",
+    "roles_or_projects": "Embedded Software Engineer",
+    "website_or_linkedin": "https://career.alfalaval.com/jobs/embedded-software-engineer-abu-dhabi-united-arab-emirates",
+    "section": "open",
+    "posting_url": "https://career.alfalaval.com/jobs/embedded-software-engineer-abu-dhabi-united-arab-emirates",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-11-25",
+    "experience": "5+ years",
+    "tags": ["C", "MCU", "Modbus", "I2C/SPI/UART", "bootloaders"]
   },
   {
     "company": "Analog",
@@ -105,6 +117,30 @@
     "experience": "2-5 years",
     "salary": "AED 7,000-12,000/month",
     "tags": ["C/C++", "STM32", "RTOS", "CAN", "UART"]
+  },
+  {
+    "company": "ARCA Technology Manufacturing",
+    "focus_area": "UAV flight-control firmware",
+    "roles_or_projects": "Embedded Software Engineer – Aerospace Systems",
+    "website_or_linkedin": "https://www.naukrigulf.com/embedded-software-engineer-aerospace-systems-jobs-in-abu-dhabi-uae-in-arca-technology-manufacturing-ltd-4-to-5-years-n-cd-331557-jid-231126000269",
+    "section": "open",
+    "posting_url": "https://www.naukrigulf.com/embedded-software-engineer-aerospace-systems-jobs-in-abu-dhabi-uae-in-arca-technology-manufacturing-ltd-4-to-5-years-n-cd-331557-jid-231126000269",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-11-23",
+    "experience": "5+ years",
+    "tags": ["C/C++", "STM32", "RTOS", "SPI/I2C/UART/CAN", "firmware"]
+  },
+  {
+    "company": "ARCA Technology Manufacturing",
+    "focus_area": "UAV flight control and autopilot software",
+    "roles_or_projects": "Senior Flight Control & Autopilot Engineer",
+    "website_or_linkedin": "https://www.naukrigulf.com/senior-flight-control-autopilot-engineer-jobs-in-abu-dhabi-uae-in-arca-technology-manufacturing-ltd-7-to-8-years-n-cd-331557-jid-231126000264",
+    "section": "open",
+    "posting_url": "https://www.naukrigulf.com/senior-flight-control-autopilot-engineer-jobs-in-abu-dhabi-uae-in-arca-technology-manufacturing-ltd-7-to-8-years-n-cd-331557-jid-231126000264",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-11-23",
+    "experience": "8+ years",
+    "tags": ["C/C++", "ArduPilot", "PX4", "Python", "embedded systems"]
   },
   {
     "company": "EDGE Group",
@@ -168,30 +204,6 @@
   },
   {
     "company": "HALCON",
-    "focus_area": "Embedded software systems engineering",
-    "roles_or_projects": "Principal Engineer - System Engineer (733541422)",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Engineer-System-Engineer-Abu/733541422/",
-    "section": "open",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Engineer-System-Engineer-Abu/733541422/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-10",
-    "experience": "15+ years",
-    "tags": ["embedded software", "DO-178C", "requirements traceability"]
-  },
-  {
-    "company": "HALCON",
-    "focus_area": "Embedded software systems engineering",
-    "roles_or_projects": "Principal Engineer - System Engineer (733541522)",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Engineer-System-Engineer-Abu/733541522/",
-    "section": "open",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Engineer-System-Engineer-Abu/733541522/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-10",
-    "experience": "15+ years",
-    "tags": ["embedded software", "DO-178C", "requirements traceability"]
-  },
-  {
-    "company": "HALCON",
     "focus_area": "Defence and aerospace embedded software",
     "roles_or_projects": "Senior Engineer - Embedded Software Developer",
     "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Embedded-Software-Developer-Abu/733541722/",
@@ -225,18 +237,6 @@
     "posted": "2026-11-01",
     "experience": "8+ years",
     "tags": ["firmware", "power electronics", "RF", "DO-178C"]
-  },
-  {
-    "company": "HALCON",
-    "focus_area": "Defence and aerospace embedded software",
-    "roles_or_projects": "Senior Engineer: Software (Embedded Software)",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Software-%28Embedded-Software%29-Abu/733539722/",
-    "section": "open",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Software-%28Embedded-Software%29-Abu/733539722/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-09",
-    "experience": "8+ years",
-    "tags": ["C/C++", "RTOS", "bare-metal", "SPI/I2C/UART/CAN"]
   },
   {
     "company": "Halian",
@@ -444,18 +444,6 @@
   },
   {
     "company": "EDGE Group",
-    "focus_area": "Defence electronics design",
-    "roles_or_projects": "Engineer II, Electronic Engineering",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Engineer-II-%2C-Electronic-Engineering-Abu/733448622/",
-    "section": "related",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Engineer-II-%2C-Electronic-Engineering-Abu/733448622/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-13",
-    "experience": "4+ years",
-    "tags": ["Altium", "PCB", "power electronics", "RF"]
-  },
-  {
-    "company": "EDGE Group",
     "focus_area": "RF and high-speed PCB design",
     "roles_or_projects": "PCB Engineer",
     "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-PCB-Engineer/733641122/",
@@ -477,6 +465,18 @@
     "posted": "2026-10-26",
     "experience": "10+ years",
     "tags": ["embedded systems", "DO-178C", "UAV"]
+  },
+  {
+    "company": "EDGE Group",
+    "focus_area": "PCBA manufacturability and electronics assembly",
+    "roles_or_projects": "Senior Engineer PCB",
+    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-PCB/733682922/",
+    "section": "related",
+    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-PCB/733682922/",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-11-27",
+    "experience": "6+ years",
+    "tags": ["PCB", "PCBA", "DFM", "electronics assembly"]
   },
   {
     "company": "EDGE Group",
@@ -515,28 +515,16 @@
     "tags": ["RF", "T/R modules", "phased array"]
   },
   {
-    "company": "HALCON",
-    "focus_area": "Embedded software integration and test",
-    "roles_or_projects": "Senior Engineer - Embedded Software Integration and Test",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Embedded-Software-Integration-and-Test-Abu/733532522/",
+    "company": "Halian",
+    "focus_area": "Secure ruggedized embedded hardware",
+    "roles_or_projects": "Senior Hardware Engineer – Secure Embedded Systems",
+    "website_or_linkedin": "https://www.halian.com/jobs/senior-hardware-engineer-secure-embedded-systems-555908",
     "section": "related",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Embedded-Software-Integration-and-Test-Abu/733532522/",
+    "posting_url": "https://www.halian.com/jobs/senior-hardware-engineer-secure-embedded-systems-555908",
     "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-06",
+    "posted": "2026-11-16",
     "experience": "8+ years",
-    "tags": ["embedded software", "integration test"]
-  },
-  {
-    "company": "HALCON",
-    "focus_area": "Defence electronic test equipment",
-    "roles_or_projects": "Senior Engineer - Test Equipment",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Test-Equipment-Abu/733540622/",
-    "section": "related",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Test-Equipment-Abu/733540622/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-09",
-    "experience": "12+ years (Bachelor's) or 8+ years (Master's)",
-    "tags": ["test equipment", "firmware", "PCB"]
+    "tags": ["PCB", "Altium", "mixed-signal", "hardware security", "MCU"]
   },
   {
     "company": "PULSE NOVA",
@@ -597,29 +585,6 @@
     "experience": "7+ years",
     "salary": "AED 13,000-15,000/month",
     "tags": ["Altium", "PCB", "FreeRTOS", "STM32", "CAN"]
-  },
-  {
-    "company": "Unikie",
-    "focus_area": "Embedded device hardware and RF",
-    "roles_or_projects": "Senior HW Engineer / RF Solutions",
-    "website_or_linkedin": "https://odoo.unikie.com/jobs/detail/senior-hw-engineer-rf-solutions-471",
-    "section": "related",
-    "posting_url": "https://odoo.unikie.com/jobs/detail/senior-hw-engineer-rf-solutions-471",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-17",
-    "experience": "8+ years",
-    "tags": ["RF", "PCB layout", "microcontrollers", "DSP", "EMC"]
-  },
-  {
-    "company": "Unikie",
-    "focus_area": "PCB layout for hardware products",
-    "roles_or_projects": "Senior HW PCB Layout Engineer",
-    "website_or_linkedin": "https://odoo.unikie.com/jobs/detail/senior-hw-pcb-layout-engineer-472",
-    "section": "related",
-    "posting_url": "https://odoo.unikie.com/jobs/detail/senior-hw-pcb-layout-engineer-472",
-    "location": "Abu Dhabi, UAE",
-    "experience": "Not stated",
-    "tags": ["Altium", "PCB layout", "high-speed", "EMC"]
   },
   {
     "company": "HIMA",
