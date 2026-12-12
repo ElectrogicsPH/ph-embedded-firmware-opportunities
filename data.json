@@ -1,22 +1,5 @@
 [
   {
-    "company": "Advanced Energy",
-    "focus_area": "Power Electronics, Power Conversion",
-    "roles_or_projects": "Firmware Engineer II",
-    "website_or_linkedin": "https://jobs.advanced-energy.com/job/Quezon-City-Firmware-Engineer-II-00-1110/1421818100/",
-    "section": "open",
-    "posting_url": "https://jobs.advanced-energy.com/job/Quezon-City-Firmware-Engineer-II-00-1110/1421818100/",
-    "location": "Quezon City, NCR",
-    "posted": "2026-11-16",
-    "experience": "2+ years",
-    "tags": [
-      "C/C++",
-      "MCU",
-      "DSP",
-      "digital power conversion"
-    ]
-  },
-  {
     "company": "Analog Devices",
     "focus_area": "Semiconductor Manufacturing, Analog Electronics",
     "roles_or_projects": "Associate Engineer, Embedded Software",
@@ -35,17 +18,37 @@
   },
   {
     "company": "Analog Devices",
-    "focus_area": "Semiconductor Manufacturing, Analog Electronics",
-    "roles_or_projects": "Principal Engineer, Systems Design/Architecture Engineering",
-    "website_or_linkedin": "https://www.linkedin.com/jobs/view/4482293101",
+    "focus_area": "Semiconductors, Analog/Mixed-Signal, Embedded Software",
+    "roles_or_projects": "Engineer, Embedded Software",
+    "website_or_linkedin": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Engineer--Embedded-Software_R269565",
     "section": "open",
-    "posting_url": "https://www.linkedin.com/jobs/view/4482293101",
-    "location": "Cavite, Calabarzon",
-    "posted": "2026-10-28",
-    "experience": "10+ years",
+    "posting_url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Engineer--Embedded-Software_R269565",
+    "location": "Bonifacio Global City, Taguig",
+    "posted": "2026-12-02",
+    "experience": "0-2 years",
     "tags": [
-      "systems architecture",
-      "mixed-signal"
+      "C/C++",
+      "Rust",
+      "MCU",
+      "SPI/I2C/UART/CAN"
+    ]
+  },
+  {
+    "company": "Apteum Corp",
+    "focus_area": "Connected Beverage Equipment, IoT",
+    "roles_or_projects": "Mid-Senior Embedded Software Engineer - Connected Devices",
+    "website_or_linkedin": "https://ph.jobstreet.com/job/94998247",
+    "section": "open",
+    "posting_url": "https://ph.jobstreet.com/job/94998247",
+    "location": "Cebu City, Central Visayas",
+    "posted": "2026-11-30",
+    "experience": "5+ years",
+    "tags": [
+      "ESP32",
+      "FreeRTOS",
+      "C/C++",
+      "OTA",
+      "cellular IoT"
     ]
   },
   {
@@ -99,6 +102,41 @@
     ]
   },
   {
+    "company": "PCI Private Limited",
+    "focus_area": "Electronics Manufacturing Services, Design Engineering",
+    "roles_or_projects": "Senior/ Lead Firmware Engineer",
+    "website_or_linkedin": "https://www.jobleads.com/ph/job/senior-lead-firmware-engineer--makati--eba9c336465fd1610b4f5c8c78415543f",
+    "section": "open",
+    "posting_url": "https://www.jobleads.com/ph/job/senior-lead-firmware-engineer--makati--eba9c336465fd1610b4f5c8c78415543f",
+    "location": "Makati, NCR",
+    "posted": "2026-12-01",
+    "experience": "5+ years",
+    "tags": [
+      "C/C#",
+      "MCU",
+      "embedded drivers",
+      "team lead"
+    ]
+  },
+  {
+    "company": "People Work Smart Services Philippines Inc",
+    "focus_area": "Solar and Battery Storage Monitoring, Industrial Controls",
+    "roles_or_projects": "Senior Embedded & Controls Engineer - Cloud, PLC & SCADA",
+    "website_or_linkedin": "https://www.jobleads.com/ph/job/senior-embedded-controls-engineer-cloud-plc-scada--central-luzon--eb4d32f846c44ac1d5fe1cf7bbd635053",
+    "section": "open",
+    "posting_url": "https://www.jobleads.com/ph/job/senior-embedded-controls-engineer-cloud-plc-scada--central-luzon--eb4d32f846c44ac1d5fe1cf7bbd635053",
+    "location": "Central Luzon",
+    "posted": "2026-11-18",
+    "experience": "5+ years",
+    "tags": [
+      "embedded C/C++",
+      "Modbus",
+      "CAN",
+      "CODESYS PLC",
+      "AWS"
+    ]
+  },
+  {
     "company": "Precision Path Technologies Inc.",
     "focus_area": "UAV Systems, Drones",
     "roles_or_projects": "UAV Systems Engineer",
@@ -144,6 +182,24 @@
     "tags": [
       "smart-card/SIM OS",
       "microcontroller"
+    ]
+  },
+  {
+    "company": "Unified Microsystems",
+    "focus_area": "Embedded Systems, IoT",
+    "roles_or_projects": "Embedded Hardware & Firmware Engineer",
+    "website_or_linkedin": "https://www.unifiedmicro.systems/careers/696156000005039009/",
+    "section": "open",
+    "posting_url": "https://www.unifiedmicro.systems/careers/696156000005039009/",
+    "location": "Quezon City, NCR",
+    "posted": "2026-04-27",
+    "experience": "3+ years",
+    "tags": [
+      "Embedded C",
+      "FreeRTOS",
+      "MQTT",
+      "RS485",
+      "I2C/SPI/UART"
     ]
   },
   {
@@ -214,24 +270,6 @@
     ]
   },
   {
-    "company": "Unified Microsystems",
-    "focus_area": "Embedded Systems, IoT",
-    "roles_or_projects": "Embedded Hardware & Firmware Engineer",
-    "website_or_linkedin": "https://www.unifiedmicro.systems/careers/696156000005039009/",
-    "section": "open",
-    "posting_url": "https://www.unifiedmicro.systems/careers/696156000005039009/",
-    "location": "Quezon City, NCR",
-    "posted": "2026-04-27",
-    "experience": "3+ years",
-    "tags": [
-      "Embedded C",
-      "FreeRTOS",
-      "MQTT",
-      "RS485",
-      "I2C/SPI/UART"
-    ]
-  },
-  {
     "company": "Accenture",
     "focus_area": "IT Consulting, Software Engineering, Embedded Systems",
     "roles_or_projects": "Embedded Java Software Developer",
@@ -260,38 +298,6 @@
     "tags": [
       "power electronics",
       "graduate program"
-    ]
-  },
-  {
-    "company": "Advanced Energy",
-    "focus_area": "Power Electronics, Power Conversion",
-    "roles_or_projects": "Electronic Engineer II",
-    "website_or_linkedin": "https://jobs.advanced-energy.com/job/Quezon-City-Electronic-Engineer-II-00-1110/1421817000/",
-    "section": "related",
-    "posting_url": "https://jobs.advanced-energy.com/job/Quezon-City-Electronic-Engineer-II-00-1110/1421817000/",
-    "location": "Quezon City, NCR",
-    "posted": "2026-10-18",
-    "experience": "3+ years",
-    "tags": [
-      "power electronics",
-      "SMPS",
-      "schematic design"
-    ]
-  },
-  {
-    "company": "Advanced Energy",
-    "focus_area": "Power Electronics, Power Conversion",
-    "roles_or_projects": "Lead Electronic Engineer",
-    "website_or_linkedin": "https://jobs.advanced-energy.com/job/Quezon-City-Lead-Electronic-Engineer-00-1110/1421817500/",
-    "section": "related",
-    "posting_url": "https://jobs.advanced-energy.com/job/Quezon-City-Lead-Electronic-Engineer-00-1110/1421817500/",
-    "location": "Quezon City, NCR",
-    "posted": "2026-10-18",
-    "experience": "7+ years",
-    "tags": [
-      "medical electronics",
-      "firmware",
-      "ISO 13485"
     ]
   },
   {
@@ -410,23 +416,6 @@
     ]
   },
   {
-    "company": "Atlas Motion",
-    "focus_area": "BLDC Motors, Robotic Actuators",
-    "roles_or_projects": "Senior R&D Engineer",
-    "website_or_linkedin": "https://www.linkedin.com/jobs/view/4490222952",
-    "section": "related",
-    "posting_url": "https://www.linkedin.com/jobs/view/4490222952",
-    "location": "Biñan, Calabarzon",
-    "posted": "2026-11-16",
-    "experience": "5+ years",
-    "tags": [
-      "electric machines",
-      "BLDC motors",
-      "actuators",
-      "FEA"
-    ]
-  },
-  {
     "company": "Dyson",
     "focus_area": "Consumer Electronics",
     "roles_or_projects": "Associate Principal Hardware Engineer",
@@ -457,6 +446,34 @@
       "software QA",
       "Azure DevOps"
     ]
+  },
+  {
+    "company": "Advanced Energy",
+    "focus_area": "Power Electronics, Power Conversion",
+    "roles_or_projects": "Firmware Engineer II",
+    "website_or_linkedin": "https://jobs.advanced-energy.com/",
+    "section": "watch"
+  },
+  {
+    "company": "Advanced Energy",
+    "focus_area": "Power Electronics, Power Conversion",
+    "roles_or_projects": "Electronic Engineer II",
+    "website_or_linkedin": "https://jobs.advanced-energy.com/",
+    "section": "watch"
+  },
+  {
+    "company": "Advanced Energy",
+    "focus_area": "Power Electronics, Power Conversion",
+    "roles_or_projects": "Lead Electronic Engineer",
+    "website_or_linkedin": "https://jobs.advanced-energy.com/",
+    "section": "watch"
+  },
+  {
+    "company": "Analog Devices",
+    "focus_area": "Semiconductor Manufacturing, Analog Electronics",
+    "roles_or_projects": "Principal Engineer, Systems Design/Architecture Engineering",
+    "website_or_linkedin": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External",
+    "section": "watch"
   },
   {
     "company": "Atlas Motion",
