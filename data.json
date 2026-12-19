@@ -18,45 +18,30 @@
   },
   {
     "company": "Analog Devices",
-    "focus_area": "Semiconductor Manufacturing, Analog Electronics",
-    "roles_or_projects": "Associate Engineer, Embedded Software",
-    "website_or_linkedin": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Bonifacio-Global-City/Associate-Engineer--Embedded-Software_R267193",
+    "focus_area": "Semiconductors, Analog/Mixed-Signal, Embedded Software",
+    "roles_or_projects": "Engineer, Embedded Software",
+    "website_or_linkedin": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Engineer--Embedded-Software_R269565",
     "section": "open",
-    "posting_url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Bonifacio-Global-City/Associate-Engineer--Embedded-Software_R267193",
-    "location": "Bonifacio Global City, NCR",
-    "posted": "2026-11-09",
+    "posting_url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Engineer--Embedded-Software_R269565",
+    "location": "Bonifacio Global City, Taguig",
+    "posted": "2026-12-01",
     "experience": "0-2 years",
     "tags": [
       "C/C++",
       "Rust",
       "MCU",
-      "I2C/SPI/UART/CAN"
-    ]
-  },
-  {
-    "company": "Analog Devices",
-    "focus_area": "Semiconductor Manufacturing, Analog Electronics",
-    "roles_or_projects": "Principal Engineer, Systems Design/Architecture Engineering",
-    "website_or_linkedin": "https://www.linkedin.com/jobs/view/4482293101",
-    "section": "open",
-    "posting_url": "https://www.linkedin.com/jobs/view/4482293101",
-    "location": "Cavite, Calabarzon",
-    "posted": "2026-10-28",
-    "experience": "10+ years",
-    "tags": [
-      "systems architecture",
-      "mixed-signal"
+      "SPI/I2C/UART/CAN"
     ]
   },
   {
     "company": "BTCPower Cebu",
     "focus_area": "EV Charging, Power Electronics",
     "roles_or_projects": "Senior Embedded Linux Firmware Engineer",
-    "website_or_linkedin": "https://www.mynimo.com/jobs/view/488086",
+    "website_or_linkedin": "https://www.jobleads.com/ph/job/senior-embedded-linux-firmware-engineer--lapu-lapu--ebd6ce0253c3c843ada46d609d3a677b7",
     "section": "open",
-    "posting_url": "https://www.mynimo.com/jobs/view/488086",
+    "posting_url": "https://www.jobleads.com/ph/job/senior-embedded-linux-firmware-engineer--lapu-lapu--ebd6ce0253c3c843ada46d609d3a677b7",
     "location": "Lapu-Lapu City, Cebu",
-    "posted": "2026-11-21",
+    "posted": "2026-11-20",
     "experience": "6+ years",
     "tags": [
       "embedded Linux",
@@ -84,6 +69,23 @@
   },
   {
     "company": "Lexmark",
+    "focus_area": "Imaging, Printing, Smart Devices, Embedded Firmware",
+    "roles_or_projects": "Embedded Firmware Engineer: Build Smart Devices",
+    "website_or_linkedin": "https://www.jobleads.com/ph/job/embedded-firmware-engineer-build-smart-devices--cebu-city--e0047b88bdb3cd740c061672ffa6ce116",
+    "section": "open",
+    "posting_url": "https://www.jobleads.com/ph/job/embedded-firmware-engineer-build-smart-devices--cebu-city--e0047b88bdb3cd740c061672ffa6ce116",
+    "location": "Cebu City, Central Visayas",
+    "posted": "2026-11-20",
+    "experience": "Mid-Senior",
+    "tags": [
+      "C/C++",
+      "embedded firmware",
+      "smart devices",
+      "debugging"
+    ]
+  },
+  {
+    "company": "Lexmark",
     "focus_area": "IoT, Imaging",
     "roles_or_projects": "Test Development Engineer w/ Signing Bonus",
     "website_or_linkedin": "https://ph.jobstreet.com/job/95468779",
@@ -96,6 +98,41 @@
       "firmware validation",
       "test automation",
       "scripting"
+    ]
+  },
+  {
+    "company": "PCI Private Limited",
+    "focus_area": "Electronics Manufacturing Services, Design Engineering",
+    "roles_or_projects": "Senior/ Lead Firmware Engineer",
+    "website_or_linkedin": "https://www.jobleads.com/ph/job/senior-lead-firmware-engineer--makati--eba9c336465fd1610b4f5c8c78415543f",
+    "section": "open",
+    "posting_url": "https://www.jobleads.com/ph/job/senior-lead-firmware-engineer--makati--eba9c336465fd1610b4f5c8c78415543f",
+    "location": "Makati, NCR",
+    "posted": "2026-11-30",
+    "experience": "5+ years",
+    "tags": [
+      "C/C#",
+      "MCU",
+      "embedded drivers",
+      "team lead"
+    ]
+  },
+  {
+    "company": "People Work Smart Services Philippines Inc",
+    "focus_area": "Solar and Battery Storage Monitoring, Industrial Controls",
+    "roles_or_projects": "Senior Embedded & Controls Engineer - Cloud, PLC & SCADA",
+    "website_or_linkedin": "https://www.jobleads.com/ph/job/senior-embedded-controls-engineer-cloud-plc-scada--central-luzon--eb4d32f846c44ac1d5fe1cf7bbd635053",
+    "section": "open",
+    "posting_url": "https://www.jobleads.com/ph/job/senior-embedded-controls-engineer-cloud-plc-scada--central-luzon--eb4d32f846c44ac1d5fe1cf7bbd635053",
+    "location": "Central Luzon",
+    "posted": "2026-11-17",
+    "experience": "5+ years",
+    "tags": [
+      "embedded C/C++",
+      "Modbus",
+      "CAN",
+      "CODESYS PLC",
+      "AWS"
     ]
   },
   {
@@ -152,24 +189,6 @@
     "location": "Cebu City, Central Visayas",
     "section": "open",
     "roles_or_projects": "Firmware Engineer",
-    "website_or_linkedin": "https://xerox.avature.net/en_US/careers/JobDetail?jobId=51067",
-    "posting_url": "https://xerox.avature.net/en_US/careers/JobDetail?jobId=51067",
-    "posted": "2026-10-26",
-    "experience": "3+ years",
-    "tags": [
-      "C/C++",
-      "Python",
-      "embedded Linux",
-      "Git",
-      "signal analysis"
-    ]
-  },
-  {
-    "company": "Xerox Philippines",
-    "focus_area": "Imaging, Printers",
-    "location": "Cebu City, Central Visayas",
-    "section": "open",
-    "roles_or_projects": "Firmware Engineer",
     "website_or_linkedin": "https://xerox.avature.net/en_US/careers/JobDetail/Firmware-Engineer/52783",
     "posting_url": "https://xerox.avature.net/en_US/careers/JobDetail/Firmware-Engineer/52783",
     "posted": "2026-10-29",
@@ -211,24 +230,6 @@
       "bootloader",
       "I2C/SPI",
       "FPGA"
-    ]
-  },
-  {
-    "company": "Unified Microsystems",
-    "focus_area": "Embedded Systems, IoT",
-    "roles_or_projects": "Embedded Hardware & Firmware Engineer",
-    "website_or_linkedin": "https://www.unifiedmicro.systems/careers/696156000005039009/",
-    "section": "open",
-    "posting_url": "https://www.unifiedmicro.systems/careers/696156000005039009/",
-    "location": "Quezon City, NCR",
-    "posted": "2026-04-27",
-    "experience": "3+ years",
-    "tags": [
-      "Embedded C",
-      "FreeRTOS",
-      "MQTT",
-      "RS485",
-      "I2C/SPI/UART"
     ]
   },
   {
@@ -281,17 +282,18 @@
   {
     "company": "Advanced Energy",
     "focus_area": "Power Electronics, Power Conversion",
-    "roles_or_projects": "Lead Electronic Engineer",
-    "website_or_linkedin": "https://jobs.advanced-energy.com/job/Quezon-City-Lead-Electronic-Engineer-00-1110/1421817500/",
+    "roles_or_projects": "Principal Power Semiconductor Engineer",
+    "website_or_linkedin": "https://jobs.advanced-energy.com/job/Quezon-City-Principal-Power-Semiconductor-Engineer-00-1110/1438564600/",
     "section": "related",
-    "posting_url": "https://jobs.advanced-energy.com/job/Quezon-City-Lead-Electronic-Engineer-00-1110/1421817500/",
+    "posting_url": "https://jobs.advanced-energy.com/job/Quezon-City-Principal-Power-Semiconductor-Engineer-00-1110/1438564600/",
     "location": "Quezon City, NCR",
-    "posted": "2026-10-18",
-    "experience": "7+ years",
+    "posted": "2026-12-06",
+    "experience": "Principal",
     "tags": [
-      "medical electronics",
-      "firmware",
-      "ISO 13485"
+      "power semiconductors",
+      "power electronics",
+      "SiC/GaN",
+      "power conversion"
     ]
   },
   {
@@ -327,6 +329,23 @@
     ]
   },
   {
+    "company": "Allegro MicroSystems",
+    "focus_area": "Semiconductors, Sensor & Power ICs, Hardware Engineering",
+    "roles_or_projects": "Senior Engineer, Hardware Engineering (R6976)",
+    "website_or_linkedin": "https://allegromicro.wd5.myworkdayjobs.com/en-US/AllegroCareers/job/Senior-Engineer--Hardware-Engineering_R6976",
+    "section": "related",
+    "posting_url": "https://allegromicro.wd5.myworkdayjobs.com/en-US/AllegroCareers/job/Senior-Engineer--Hardware-Engineering_R6976",
+    "location": "Alabang, Muntinlupa, NCR",
+    "posted": "2026-10-29",
+    "experience": "Senior",
+    "tags": [
+      "hardware architecture",
+      "semiconductors",
+      "PCB/validation",
+      "mentoring"
+    ]
+  },
+  {
     "company": "Analog Devices",
     "focus_area": "Semiconductor Manufacturing, Analog Electronics",
     "roles_or_projects": "Associate Engineer, Test Engineering - Product Development (R265874)",
@@ -341,40 +360,6 @@
       "test fixtures",
       "PCB",
       "product development"
-    ]
-  },
-  {
-    "company": "Analog Devices",
-    "focus_area": "Semiconductor Manufacturing, Analog Electronics",
-    "roles_or_projects": "Associate Test Engineer - Product Development (R266527)",
-    "website_or_linkedin": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-GTC/Associate-Test-Engineer---Product-Development_R266527",
-    "section": "related",
-    "posting_url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-GTC/Associate-Test-Engineer---Product-Development_R266527",
-    "location": "Cavite, Calabarzon",
-    "posted": "2026-11-08",
-    "experience": "0-2 years",
-    "tags": [
-      "semiconductor test",
-      "test fixtures",
-      "PCB",
-      "product development"
-    ]
-  },
-  {
-    "company": "Analog Devices",
-    "focus_area": "Semiconductor Manufacturing, Analog Electronics",
-    "roles_or_projects": "Engineer - Test Engineering - Manufacturing Engineering - Eval Board Operations (R266943)",
-    "website_or_linkedin": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-jp/Engineer---Test-Engineering---Manufacturing-Engineering---Eval-Board-Operations_R266943",
-    "section": "related",
-    "posting_url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-jp/Engineer---Test-Engineering---Manufacturing-Engineering---Eval-Board-Operations_R266943",
-    "location": "Cavite, Calabarzon",
-    "posted": "2026-11-03",
-    "experience": "2+ years",
-    "tags": [
-      "evaluation boards",
-      "board bring-up",
-      "firmware",
-      "manufacturing test"
     ]
   },
   {
@@ -412,18 +397,35 @@
   {
     "company": "Atlas Motion",
     "focus_area": "BLDC Motors, Robotic Actuators",
-    "roles_or_projects": "Senior R&D Engineer",
-    "website_or_linkedin": "https://www.linkedin.com/jobs/view/4490222952",
+    "roles_or_projects": "Junior Engineer - Motors",
+    "website_or_linkedin": "https://jobs.ashbyhq.com/atlasmotion/0bf38821-3825-4c28-bc72-1d6d08bf4517",
     "section": "related",
-    "posting_url": "https://www.linkedin.com/jobs/view/4490222952",
+    "posting_url": "https://jobs.ashbyhq.com/atlasmotion/0bf38821-3825-4c28-bc72-1d6d08bf4517",
     "location": "Biñan, Calabarzon",
-    "posted": "2026-11-16",
+    "posted": "2026-12-04",
+    "experience": "Junior / Entry-level",
+    "tags": [
+      "BLDC motors",
+      "characterisation testing",
+      "Python",
+      "FEMM"
+    ]
+  },
+  {
+    "company": "BTCPower Cebu",
+    "focus_area": "EV Charging Systems, Power Electronics",
+    "roles_or_projects": "Sr. Electrical Design Engineer",
+    "website_or_linkedin": "https://www.mynimo.com/jobs/view/489978",
+    "section": "related",
+    "posting_url": "https://www.mynimo.com/jobs/view/489978",
+    "location": "Lapu-Lapu City, Cebu",
+    "posted": "2026-12-18",
     "experience": "5+ years",
     "tags": [
-      "electric machines",
-      "BLDC motors",
-      "actuators",
-      "FEA"
+      "schematics",
+      "PCB layout",
+      "EV charging",
+      "prototyping"
     ]
   },
   {
@@ -444,6 +446,58 @@
     ]
   },
   {
+    "company": "Dyson",
+    "focus_area": "Consumer Appliances, Robotics, Test Automation",
+    "roles_or_projects": "Engineer, Automation Technology (JR38076-1)",
+    "website_or_linkedin": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Engineer--Automation-Technology_JR38076-1",
+    "section": "related",
+    "posting_url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Engineer--Automation-Technology_JR38076-1",
+    "location": "Santo Tomas City, Batangas",
+    "posted": "2026-12-03",
+    "experience": "Mid-level",
+    "tags": [
+      "LabVIEW",
+      "Python",
+      "PLC",
+      "test automation",
+      "V&V"
+    ]
+  },
+  {
+    "company": "Dyson",
+    "focus_area": "Consumer Appliances, Motors, Power Electronics",
+    "roles_or_projects": "Senior Motor Drives Engineer (JR39796)",
+    "website_or_linkedin": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Senior-Motor-Drives-Engineer_JR39796",
+    "section": "related",
+    "posting_url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Senior-Motor-Drives-Engineer_JR39796",
+    "location": "Santo Tomas City, Batangas",
+    "posted": "2026-12-10",
+    "experience": "Senior",
+    "tags": [
+      "motor control",
+      "power electronics",
+      "electrical machines",
+      "simulation"
+    ]
+  },
+  {
+    "company": "Dyson",
+    "focus_area": "Consumer Appliances, Wireless Hardware, Electronics",
+    "roles_or_projects": "Senior Wireless Hardware Engineer (JR36656-1)",
+    "website_or_linkedin": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Lead-Wireless-Software-Integration-Engineer_JR36656-1",
+    "section": "related",
+    "posting_url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Lead-Wireless-Software-Integration-Engineer_JR36656-1",
+    "location": "Santo Tomas City, Batangas",
+    "posted": "2026-12-15",
+    "experience": "Senior",
+    "tags": [
+      "wireless hardware",
+      "electronics design",
+      "RF/circuit testing",
+      "NPD"
+    ]
+  },
+  {
     "company": "Emerson",
     "focus_area": "Industrial Automation, Process Control, Control Systems",
     "roles_or_projects": "Embedded Software Test Engineer",
@@ -457,6 +511,58 @@
       "software QA",
       "Azure DevOps"
     ]
+  },
+  {
+    "company": "Nexperia",
+    "focus_area": "Semiconductors, Discrete & Power Devices, Test Engineering",
+    "roles_or_projects": "Engineer, Test (R-20013784)",
+    "website_or_linkedin": "https://nexperia.wd3.myworkdayjobs.com/en-US/careers/job/Engineer--Test_R-20013784",
+    "section": "related",
+    "posting_url": "https://nexperia.wd3.myworkdayjobs.com/en-US/careers/job/Engineer--Test_R-20013784",
+    "location": "Cabuyao, Calabarzon",
+    "posted": "2026-03-05",
+    "experience": "Mid-level",
+    "tags": [
+      "ATE",
+      "electrical final test",
+      "GR&R",
+      "yield optimization"
+    ]
+  },
+  {
+    "company": "Advanced Energy",
+    "focus_area": "Power Electronics, Power Conversion",
+    "roles_or_projects": "Lead Electronic Engineer",
+    "website_or_linkedin": "https://jobs.advanced-energy.com/",
+    "section": "watch"
+  },
+  {
+    "company": "Analog Devices",
+    "focus_area": "Semiconductor Manufacturing, Analog Electronics",
+    "roles_or_projects": "Associate Engineer, Embedded Software",
+    "website_or_linkedin": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External",
+    "section": "watch"
+  },
+  {
+    "company": "Analog Devices",
+    "focus_area": "Semiconductor Manufacturing, Analog Electronics",
+    "roles_or_projects": "Associate Test Engineer - Product Development (R266527)",
+    "website_or_linkedin": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External",
+    "section": "watch"
+  },
+  {
+    "company": "Analog Devices",
+    "focus_area": "Semiconductor Manufacturing, Analog Electronics",
+    "roles_or_projects": "Engineer - Test Engineering - Manufacturing Engineering - Eval Board Operations (R266943)",
+    "website_or_linkedin": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External",
+    "section": "watch"
+  },
+  {
+    "company": "Analog Devices",
+    "focus_area": "Semiconductor Manufacturing, Analog Electronics",
+    "roles_or_projects": "Principal Engineer, Systems Design/Architecture Engineering",
+    "website_or_linkedin": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External",
+    "section": "watch"
   },
   {
     "company": "Atlas Motion",
@@ -543,10 +649,24 @@
     "section": "watch"
   },
   {
+    "company": "Unified Microsystems",
+    "focus_area": "Embedded Systems, IoT",
+    "roles_or_projects": "Embedded Hardware & Firmware Engineer",
+    "website_or_linkedin": "https://www.unifiedmicro.systems/careers/",
+    "section": "watch"
+  },
+  {
     "company": "Varex Imaging Philippines",
     "focus_area": "Medical Devices",
     "roles_or_projects": "Development Engineer Medical Devices",
     "website_or_linkedin": "https://vareximaging.wd103.myworkdayjobs.com/en-US/External_Career_Site",
+    "section": "watch"
+  },
+  {
+    "company": "Xerox Philippines",
+    "focus_area": "Imaging, Printers",
+    "roles_or_projects": "Firmware Engineer",
+    "website_or_linkedin": "https://xerox.avature.net/en_US/careers",
     "section": "watch"
   }
 ]
