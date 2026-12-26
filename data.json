@@ -34,6 +34,24 @@
     ]
   },
   {
+    "company": "Analog Devices",
+    "focus_area": "Semiconductors, Analog/Mixed-Signal, Embedded Software",
+    "roles_or_projects": "Staff Engineer, Embedded Software",
+    "website_or_linkedin": "https://ph.jobstreet.com/job/92962146",
+    "section": "open",
+    "posting_url": "https://ph.jobstreet.com/job/92962146",
+    "location": "Bonifacio Global City, Taguig",
+    "posted": "2026-11-20",
+    "experience": "7+ years",
+    "tags": [
+      "embedded systems architecture",
+      "SoC",
+      "C/C++",
+      "CI/CD",
+      "hardware-software integration"
+    ]
+  },
+  {
     "company": "BTCPower Cebu",
     "focus_area": "EV Charging, Power Electronics",
     "roles_or_projects": "Senior Embedded Linux Firmware Engineer",
@@ -401,7 +419,7 @@
     "website_or_linkedin": "https://jobs.ashbyhq.com/atlasmotion/0bf38821-3825-4c28-bc72-1d6d08bf4517",
     "section": "related",
     "posting_url": "https://jobs.ashbyhq.com/atlasmotion/0bf38821-3825-4c28-bc72-1d6d08bf4517",
-    "location": "Biñan, Calabarzon",
+    "location": "Bi\u00f1an, Calabarzon",
     "posted": "2026-12-04",
     "experience": "Junior / Entry-level",
     "tags": [
@@ -461,6 +479,24 @@
       "PLC",
       "test automation",
       "V&V"
+    ]
+  },
+  {
+    "company": "Dyson",
+    "focus_area": "Consumer Appliances, Motors, Power Electronics",
+    "roles_or_projects": "Motor Drives Engineer (JR37866)",
+    "website_or_linkedin": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Motor-Drives-Engineer_JR37866",
+    "section": "related",
+    "posting_url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Motor-Drives-Engineer_JR37866",
+    "location": "Santo Tomas City, Batangas",
+    "posted": "2026-11-20",
+    "experience": "Not stated",
+    "tags": [
+      "motor control",
+      "power electronics",
+      "MATLAB/Simulink",
+      "C",
+      "Python"
     ]
   },
   {
