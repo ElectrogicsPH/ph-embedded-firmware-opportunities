@@ -9,7 +9,13 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-06",
     "experience": "5-7+ years",
-    "tags": ["C/C++", "RTOS", "FreeRTOS", "SPI/I2C/UART/CAN", "DO-178C"]
+    "tags": [
+      "C/C++",
+      "RTOS",
+      "FreeRTOS",
+      "SPI/I2C/UART/CAN",
+      "DO-178C"
+    ]
   },
   {
     "company": "ADASI",
@@ -21,7 +27,13 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-06",
     "experience": "5-7+ years",
-    "tags": ["C/C++", "RTOS", "FreeRTOS", "SPI/I2C/UART/CAN", "DO-178C"]
+    "tags": [
+      "C/C++",
+      "RTOS",
+      "FreeRTOS",
+      "SPI/I2C/UART/CAN",
+      "DO-178C"
+    ]
   },
   {
     "company": "ADASI",
@@ -31,9 +43,14 @@
     "section": "open",
     "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Embedded-Software-Engineer-Abu/733593322/",
     "location": "Abu Dhabi, UAE",
-    "posted": "2026-10-26",
+    "posted": "2026-12-23",
     "experience": "7+ years",
-    "tags": ["C/C++", "RTOS", "DO-178C", "flight computer"]
+    "tags": [
+      "C/C++",
+      "RTOS",
+      "DO-178C",
+      "flight computer"
+    ]
   },
   {
     "company": "ADASI",
@@ -45,19 +62,13 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-06",
     "experience": "5-7+ years",
-    "tags": ["C/C++", "RTOS", "FreeRTOS", "SPI/I2C/UART/CAN", "DO-178C"]
-  },
-  {
-    "company": "Advanced Concepts",
-    "focus_area": "RF embedded software, defence communications",
-    "roles_or_projects": "Senior Engineer (C&E) - RF Signal Processing Software",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-%28C&E%29-RF-Signal-Processing-Software-Abu/732890522/",
-    "section": "open",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-%28C&E%29-RF-Signal-Processing-Software-Abu/732890522/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-01",
-    "experience": "8+ years",
-    "tags": ["C/C++", "RTOS", "bare-metal", "Yocto", "Linux drivers"]
+    "tags": [
+      "C/C++",
+      "RTOS",
+      "FreeRTOS",
+      "SPI/I2C/UART/CAN",
+      "DO-178C"
+    ]
   },
   {
     "company": "Advanced Concepts",
@@ -69,19 +80,31 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-27",
     "experience": "8+ years",
-    "tags": ["VHDL", "FPGA", "Verilog", "Yocto", "C/C++"]
+    "tags": [
+      "VHDL",
+      "FPGA",
+      "Verilog",
+      "Yocto",
+      "C/C++"
+    ]
   },
   {
     "company": "Alfa Laval",
     "focus_area": "Sonihull ultrasonic antifouling, maritime embedded software",
     "roles_or_projects": "Embedded Software Engineer",
-    "website_or_linkedin": "https://career.alfalaval.com/jobs/embedded-software-engineer-abu-dhabi-united-arab-emirates",
+    "website_or_linkedin": "https://www.linkedin.com/jobs/view/embedded-software-engineer-at-alfa-laval-4494657729",
     "section": "open",
-    "posting_url": "https://career.alfalaval.com/jobs/embedded-software-engineer-abu-dhabi-united-arab-emirates",
+    "posting_url": "https://www.linkedin.com/jobs/view/embedded-software-engineer-at-alfa-laval-4494657729",
     "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-25",
+    "posted": "2026-12-22",
     "experience": "5+ years",
-    "tags": ["C", "MCU", "Modbus", "I2C/SPI/UART", "bootloaders"]
+    "tags": [
+      "C",
+      "MCU",
+      "Modbus",
+      "I2C/SPI/UART",
+      "bootloaders"
+    ]
   },
   {
     "company": "Analog",
@@ -92,19 +115,13 @@
     "posting_url": "https://ae.indeed.com/viewjob?jk=103a95c749a9b6eb",
     "location": "Abu Dhabi, UAE",
     "experience": "5+ years",
-    "tags": ["embedded Linux", "NVIDIA Jetson", "BSP", "ROS 2", "C++"]
-  },
-  {
-    "company": "ARCA Technologies",
-    "focus_area": "UAV flight control, ArduPilot",
-    "roles_or_projects": "ArduPilot Software Engineer",
-    "website_or_linkedin": "https://www.linkedin.com/jobs/view/4491694979/",
-    "section": "open",
-    "posting_url": "https://www.linkedin.com/jobs/view/4491694979/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-20",
-    "experience": "Not stated",
-    "tags": ["ArduPilot", "C/C++", "MAVLink", "Pixhawk"]
+    "tags": [
+      "embedded Linux",
+      "NVIDIA Jetson",
+      "BSP",
+      "ROS 2",
+      "C++"
+    ]
   },
   {
     "company": "ARCA Technology Manufacturing",
@@ -116,7 +133,13 @@
     "location": "Abu Dhabi, UAE",
     "experience": "2-5 years",
     "salary": "AED 7,000-12,000/month",
-    "tags": ["C/C++", "STM32", "RTOS", "CAN", "UART"]
+    "tags": [
+      "C/C++",
+      "STM32",
+      "RTOS",
+      "CAN",
+      "UART"
+    ]
   },
   {
     "company": "ARCA Technology Manufacturing",
@@ -128,7 +151,13 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-23",
     "experience": "5+ years",
-    "tags": ["C/C++", "STM32", "RTOS", "SPI/I2C/UART/CAN", "firmware"]
+    "tags": [
+      "C/C++",
+      "STM32",
+      "RTOS",
+      "SPI/I2C/UART/CAN",
+      "firmware"
+    ]
   },
   {
     "company": "ARCA Technology Manufacturing",
@@ -140,19 +169,13 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-23",
     "experience": "8+ years",
-    "tags": ["C/C++", "ArduPilot", "PX4", "Python", "embedded systems"]
-  },
-  {
-    "company": "EDGE Group",
-    "focus_area": "Avionics embedded software",
-    "roles_or_projects": "Embedded Software Engineer II",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Embedded-Software-Engineer-II-Abu/733113122/",
-    "section": "open",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Embedded-Software-Engineer-II-Abu/733113122/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-23",
-    "experience": "5-7 years",
-    "tags": ["C/C++", "ARM", "STM32", "DO-178C"]
+    "tags": [
+      "C/C++",
+      "ArduPilot",
+      "PX4",
+      "Python",
+      "embedded systems"
+    ]
   },
   {
     "company": "EDGE Group",
@@ -164,7 +187,13 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-04",
     "experience": "5-7+ years",
-    "tags": ["C/C++", "RTOS", "FreeRTOS", "SPI/I2C/UART/CAN", "DO-178C"]
+    "tags": [
+      "C/C++",
+      "RTOS",
+      "FreeRTOS",
+      "SPI/I2C/UART/CAN",
+      "DO-178C"
+    ]
   },
   {
     "company": "EDGE Group",
@@ -176,7 +205,13 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-06",
     "experience": "5-7+ years",
-    "tags": ["C/C++", "RTOS", "FreeRTOS", "SPI/I2C/UART/CAN", "DO-178C"]
+    "tags": [
+      "C/C++",
+      "RTOS",
+      "FreeRTOS",
+      "SPI/I2C/UART/CAN",
+      "DO-178C"
+    ]
   },
   {
     "company": "EDGE Group",
@@ -188,7 +223,13 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-06",
     "experience": "5-7+ years",
-    "tags": ["C/C++", "RTOS", "FreeRTOS", "SPI/I2C/UART/CAN", "DO-178C"]
+    "tags": [
+      "C/C++",
+      "RTOS",
+      "FreeRTOS",
+      "SPI/I2C/UART/CAN",
+      "DO-178C"
+    ]
   },
   {
     "company": "EDGE Group",
@@ -200,7 +241,13 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-06",
     "experience": "5-7+ years",
-    "tags": ["C/C++", "RTOS", "FreeRTOS", "SPI/I2C/UART/CAN", "DO-178C"]
+    "tags": [
+      "C/C++",
+      "RTOS",
+      "FreeRTOS",
+      "SPI/I2C/UART/CAN",
+      "DO-178C"
+    ]
   },
   {
     "company": "HALCON",
@@ -210,21 +257,14 @@
     "section": "open",
     "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Embedded-Software-Developer-Abu/733541722/",
     "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-10",
+    "posted": "2026-12-09",
     "experience": "8+ years",
-    "tags": ["C/C++", "RTOS", "BSP", "DO-178C"]
-  },
-  {
-    "company": "HALCON",
-    "focus_area": "Defence embedded software",
-    "roles_or_projects": "Senior Engineer Software",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Software-Abu/733644622/",
-    "section": "open",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Software-Abu/733644622/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-12",
-    "experience": "7+ years",
-    "tags": ["embedded software", "FPGA", "Xilinx"]
+    "tags": [
+      "C/C++",
+      "RTOS",
+      "BSP",
+      "DO-178C"
+    ]
   },
   {
     "company": "HALCON",
@@ -236,7 +276,12 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-01",
     "experience": "8+ years",
-    "tags": ["firmware", "power electronics", "RF", "DO-178C"]
+    "tags": [
+      "firmware",
+      "power electronics",
+      "RF",
+      "DO-178C"
+    ]
   },
   {
     "company": "Halian",
@@ -248,7 +293,13 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-16",
     "experience": "10+ years",
-    "tags": ["ROS2", "PX4", "embedded Linux", "NVIDIA Jetson", "BSP"]
+    "tags": [
+      "ROS2",
+      "PX4",
+      "embedded Linux",
+      "NVIDIA Jetson",
+      "BSP"
+    ]
   },
   {
     "company": "Halian",
@@ -260,7 +311,13 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-17",
     "experience": "8+ years",
-    "tags": ["C/C++", "PX4", "NuttX", "MAVLink", "CAN"]
+    "tags": [
+      "C/C++",
+      "PX4",
+      "NuttX",
+      "MAVLink",
+      "CAN"
+    ]
   },
   {
     "company": "Halian",
@@ -272,7 +329,13 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-16",
     "experience": "5-8+ years",
-    "tags": ["C/C++", "Zephyr", "ARM Cortex-M", "secure boot", "MCUboot"]
+    "tags": [
+      "C/C++",
+      "Zephyr",
+      "ARM Cortex-M",
+      "secure boot",
+      "MCUboot"
+    ]
   },
   {
     "company": "Halian",
@@ -284,7 +347,13 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-16",
     "experience": "8+ years",
-    "tags": ["ROS2", "PX4", "embedded Linux", "Qualcomm", "BSP"]
+    "tags": [
+      "ROS2",
+      "PX4",
+      "embedded Linux",
+      "Qualcomm",
+      "BSP"
+    ]
   },
   {
     "company": "Micropolis Robotics",
@@ -295,7 +364,13 @@
     "posting_url": "https://micropolis.ai/careers/senior-embedded-systems-engineer-automotive-stm32",
     "location": "Dubai, UAE",
     "experience": "Not stated",
-    "tags": ["STM32", "C/C++", "RTOS", "CAN", "I2C/SPI/UART"]
+    "tags": [
+      "STM32",
+      "C/C++",
+      "RTOS",
+      "CAN",
+      "I2C/SPI/UART"
+    ]
   },
   {
     "company": "Sanvi Business Solutions",
@@ -307,7 +382,13 @@
     "location": "Abu Dhabi, UAE",
     "experience": "5+ years",
     "salary": "AED 10,000-12,000/month + accommodation",
-    "tags": ["ArduPilot", "PX4", "STM32", "C/C++", "CAN"]
+    "tags": [
+      "ArduPilot",
+      "PX4",
+      "STM32",
+      "C/C++",
+      "CAN"
+    ]
   },
   {
     "company": "Sanvi Engineering",
@@ -320,7 +401,13 @@
     "posted": "2026-11-02",
     "experience": "5+ years",
     "salary": "AED 8,000-10,000 + accommodation",
-    "tags": ["ArduPilot", "PX4", "STM32", "C/C++", "CAN"]
+    "tags": [
+      "ArduPilot",
+      "PX4",
+      "STM32",
+      "C/C++",
+      "CAN"
+    ]
   },
   {
     "company": "Sundus Management Consultancy",
@@ -332,7 +419,13 @@
     "location": "Dubai, UAE",
     "posted": "2026-10-26",
     "experience": "5-10 years",
-    "tags": ["ROS2", "RTOS", "embedded Linux", "C/C++", "bare-metal"]
+    "tags": [
+      "ROS2",
+      "RTOS",
+      "embedded Linux",
+      "C/C++",
+      "bare-metal"
+    ]
   },
   {
     "company": "The Greater Change",
@@ -344,19 +437,82 @@
     "location": "Dubai, UAE",
     "posted": "2026-11-07",
     "experience": "4+ years",
-    "tags": ["IoT", "BLE", "wearables", "Wi-Fi"]
+    "tags": [
+      "IoT",
+      "BLE",
+      "wearables",
+      "Wi-Fi"
+    ]
+  },
+  {
+    "company": "Advanced Concepts",
+    "focus_area": "Advanced autonomous systems, Jetson and Linux BSP",
+    "roles_or_projects": "Principal Engineer – Embedded Software (E&E)",
+    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Engineer-Embedded-Software-%28E&E%29-Abu/733356822/",
+    "section": "open",
+    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Engineer-Embedded-Software-%28E&E%29-Abu/733356822/",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-11-28",
+    "experience": "15+ years",
+    "tags": [
+      "C/C++",
+      "Linux drivers",
+      "Jetson",
+      "FreeRTOS",
+      "bare-metal"
+    ]
+  },
+  {
+    "company": "EDGE Group",
+    "focus_area": "Engine control and gas-turbine ECU/FADEC firmware",
+    "roles_or_projects": "Senior Embedded Software Engineer (ECU/FADEC)",
+    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer/733703922/",
+    "section": "open",
+    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer/733703922/",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-12-08",
+    "experience": "8+ years",
+    "tags": [
+      "C/C++",
+      "DO-178C",
+      "RTOS",
+      "ECU",
+      "HIL/SIL"
+    ]
   },
   {
     "company": "ADASI",
-    "focus_area": "UAV avionics assembly and test",
-    "roles_or_projects": "Electronics Engineer",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Electronics-Engineer-Abu/733612122/",
-    "section": "related",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Electronics-Engineer-Abu/733612122/",
+    "focus_area": "Unmanned systems (UAV/UGV/USV) embedded and application software",
+    "roles_or_projects": "Senior Embedded Software Engineer (733565322)",
+    "website_or_linkedin": "https://careers.edgegroup.ae/job/EDGE/733565322/",
+    "section": "open",
+    "posting_url": "https://careers.edgegroup.ae/job/EDGE/733565322/",
     "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-01",
-    "experience": "3-5 years",
-    "tags": ["avionics", "acceptance test", "UAV"]
+    "posted": "2026-12-17",
+    "experience": "10-15 years",
+    "tags": [
+      "C++",
+      "Python",
+      "C#",
+      "UAV",
+      "sensor fusion"
+    ]
+  },
+  {
+    "company": "Set2Recruit",
+    "focus_area": "Recruitment for Abu Dhabi embedded engineering roles",
+    "roles_or_projects": "Embedded Software Engineer",
+    "website_or_linkedin": "https://www.linkedin.com/jobs/view/embedded-software-engineer-at-set2recruit-4503897381",
+    "section": "open",
+    "posting_url": "https://www.linkedin.com/jobs/view/embedded-software-engineer-at-set2recruit-4503897381",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-12-22",
+    "experience": "6+ years",
+    "tags": [
+      "C/C++",
+      "embedded",
+      "RTOS"
+    ]
   },
   {
     "company": "ADASI",
@@ -368,7 +524,11 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-02",
     "experience": "10+ years",
-    "tags": ["ATE", "HIL", "UAV"]
+    "tags": [
+      "ATE",
+      "HIL",
+      "UAV"
+    ]
   },
   {
     "company": "ADASI",
@@ -380,19 +540,11 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-11",
     "experience": "7-10+ years",
-    "tags": ["EMC", "EMI", "HFSS"]
-  },
-  {
-    "company": "Advanced Concepts",
-    "focus_area": "Defence electronics and PCB design",
-    "roles_or_projects": "Senior Engineer - Hardware (E&E)",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Hardware-%28E&E%29-Abu/733519422/",
-    "section": "related",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Hardware-%28E&E%29-Abu/733519422/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-10-31",
-    "experience": "8+ years",
-    "tags": ["Altium", "PCB", "VHDL", "FPGA"]
+    "tags": [
+      "EMC",
+      "EMI",
+      "HFSS"
+    ]
   },
   {
     "company": "Dyson",
@@ -404,7 +556,11 @@
     "location": "Dubai, UAE",
     "posted": "2026-11-11",
     "experience": "Not stated",
-    "tags": ["IoT", "embedded software", "Python"]
+    "tags": [
+      "IoT",
+      "embedded software",
+      "Python"
+    ]
   },
   {
     "company": "Dyson",
@@ -416,7 +572,12 @@
     "location": "Dubai, UAE",
     "posted": "2026-11-10",
     "experience": "15+ years",
-    "tags": ["embedded testing", "IoT", "Python", "HIL"]
+    "tags": [
+      "embedded testing",
+      "IoT",
+      "Python",
+      "HIL"
+    ]
   },
   {
     "company": "Dyson",
@@ -428,31 +589,11 @@
     "location": "Dubai, UAE",
     "posted": "2026-11-11",
     "experience": "Not stated",
-    "tags": ["embedded software", "Python", "RTOS"]
-  },
-  {
-    "company": "EDGE Group",
-    "focus_area": "RF and microwave electronics",
-    "roles_or_projects": "Engineer II - RF Microwave Engineer",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Engineer-II-RF-Microwave-Engineer/733152322/",
-    "section": "related",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Engineer-II-RF-Microwave-Engineer/733152322/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-05",
-    "experience": "5+ years",
-    "tags": ["RF", "T/R modules", "HFSS"]
-  },
-  {
-    "company": "EDGE Group",
-    "focus_area": "RF and high-speed PCB design",
-    "roles_or_projects": "PCB Engineer",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-PCB-Engineer/733641122/",
-    "section": "related",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-PCB-Engineer/733641122/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-12",
-    "experience": "5+ years",
-    "tags": ["PCB", "RF", "high-speed digital"]
+    "tags": [
+      "embedded software",
+      "Python",
+      "RTOS"
+    ]
   },
   {
     "company": "EDGE Group",
@@ -464,19 +605,11 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-24",
     "experience": "10+ years",
-    "tags": ["embedded systems", "DO-178C", "UAV"]
-  },
-  {
-    "company": "EDGE Group",
-    "focus_area": "PCBA manufacturability and electronics assembly",
-    "roles_or_projects": "Senior Engineer PCB",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-PCB/733682922/",
-    "section": "related",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-PCB/733682922/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-27",
-    "experience": "6+ years",
-    "tags": ["PCB", "PCBA", "DFM", "electronics assembly"]
+    "tags": [
+      "embedded systems",
+      "DO-178C",
+      "UAV"
+    ]
   },
   {
     "company": "EDGE Group",
@@ -488,7 +621,11 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-16",
     "experience": "7+ years",
-    "tags": ["embedded systems", "DO-178C", "test automation"]
+    "tags": [
+      "embedded systems",
+      "DO-178C",
+      "test automation"
+    ]
   },
   {
     "company": "EDGE Group",
@@ -500,7 +637,10 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-06",
     "experience": "5+ years",
-    "tags": ["embedded systems", "DO-178C"]
+    "tags": [
+      "embedded systems",
+      "DO-178C"
+    ]
   },
   {
     "company": "EDGE Group",
@@ -512,7 +652,11 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-11",
     "experience": "7+ years",
-    "tags": ["RF", "T/R modules", "phased array"]
+    "tags": [
+      "RF",
+      "T/R modules",
+      "phased array"
+    ]
   },
   {
     "company": "Halian",
@@ -524,19 +668,13 @@
     "location": "Abu Dhabi, UAE",
     "posted": "2026-11-16",
     "experience": "8+ years",
-    "tags": ["PCB", "Altium", "mixed-signal", "hardware security", "MCU"]
-  },
-  {
-    "company": "PULSE NOVA",
-    "focus_area": "Radar electronics",
-    "roles_or_projects": "Radar Hardware Engineer",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/ABU-DHABI-Radar-Hardware-Engineer/733214122/",
-    "section": "related",
-    "posting_url": "https://careers.edgegroup.ae/job/ABU-DHABI-Radar-Hardware-Engineer/733214122/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-17",
-    "experience": "5+ years",
-    "tags": ["PCB", "schematics", "EMC/EMI"]
+    "tags": [
+      "PCB",
+      "Altium",
+      "mixed-signal",
+      "hardware security",
+      "MCU"
+    ]
   },
   {
     "company": "Technology Innovation Institute",
@@ -548,7 +686,12 @@
     "location": "United Arab Emirates",
     "posted": "2026-11-17",
     "experience": "2+ years",
-    "tags": ["PX4", "ArduPilot", "ROS2", "C/C++"]
+    "tags": [
+      "PX4",
+      "ArduPilot",
+      "ROS2",
+      "C/C++"
+    ]
   },
   {
     "company": "Technology Innovation Institute",
@@ -560,7 +703,12 @@
     "location": "United Arab Emirates",
     "posted": "2026-11-10",
     "experience": "4+ years",
-    "tags": ["PCB", "schematic/layout", "low-noise analog", "EMC/EMI"]
+    "tags": [
+      "PCB",
+      "schematic/layout",
+      "low-noise analog",
+      "EMC/EMI"
+    ]
   },
   {
     "company": "Technology Innovation Institute",
@@ -572,7 +720,13 @@
     "location": "United Arab Emirates",
     "posted": "2026-11-15",
     "experience": "5+ years",
-    "tags": ["firmware", "side-channel", "JTAG", "ARM Cortex-M", "Python"]
+    "tags": [
+      "firmware",
+      "side-channel",
+      "JTAG",
+      "ARM Cortex-M",
+      "Python"
+    ]
   },
   {
     "company": "Ultiwiseconsult",
@@ -584,13 +738,51 @@
     "location": "Dubai, UAE",
     "experience": "7+ years",
     "salary": "AED 13,000-15,000/month",
-    "tags": ["Altium", "PCB", "FreeRTOS", "STM32", "CAN"]
+    "tags": [
+      "Altium",
+      "PCB",
+      "FreeRTOS",
+      "STM32",
+      "CAN"
+    ]
+  },
+  {
+    "company": "ADASI",
+    "focus_area": "Aviation and UAV test-equipment software",
+    "roles_or_projects": "Test Equipment Software Manager",
+    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Test-Equipment-Software-Manager-Abu/733741622/",
+    "section": "related",
+    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Test-Equipment-Software-Manager-Abu/733741622/",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-12-23",
+    "experience": "10+ years",
+    "tags": [
+      "embedded systems",
+      "DO-178C",
+      "Qt",
+      "UAV",
+      "test equipment"
+    ]
   },
   {
     "company": "HIMA",
     "focus_area": "Safety-related automation, process and rail",
     "roles_or_projects": "Safety controller and firmware engineering",
     "website_or_linkedin": "https://hima.wd103.myworkdayjobs.com/en-US/HIMAGroupCareers",
+    "section": "watch"
+  },
+  {
+    "company": "PULSE NOVA",
+    "focus_area": "Radar and defence electronics",
+    "roles_or_projects": "Radar and RF hardware engineering",
+    "website_or_linkedin": "https://careers.edgegroup.ae/",
+    "section": "watch"
+  },
+  {
+    "company": "ARCA Technologies",
+    "focus_area": "UAV flight control, ArduPilot",
+    "roles_or_projects": "ArduPilot and autonomy software",
+    "website_or_linkedin": "https://www.naukrigulf.com/arca-technology-manufacturing-ltd-cid-331557-jobs-cdp",
     "section": "watch"
   }
 ]
