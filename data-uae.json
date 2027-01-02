@@ -1,39 +1,138 @@
 [
   {
     "company": "ADASI",
-    "focus_area": "Unmanned systems, aerospace embedded software",
-    "roles_or_projects": "Principal Embedded Software Engineer (733532022)",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Embedded-Software-Engineer-Abu/733532022/",
-    "section": "open",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Embedded-Software-Engineer-Abu/733532022/",
+    "focus_area": "UAV ground control station systems",
+    "roles_or_projects": "Senior Systems Engineer - UAV Ground Control Station (GCS)",
+    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Systems-Engineer-UAV-Ground-Control-Station-%28GCS%29-Abu/733506422/",
+    "section": "related",
+    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Systems-Engineer-UAV-Ground-Control-Station-%28GCS%29-Abu/733506422/",
     "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-06",
-    "experience": "5-7+ years",
+    "posted": "2026-12-16",
+    "experience": "12+ years",
     "tags": [
-      "C/C++",
-      "RTOS",
-      "FreeRTOS",
-      "SPI/I2C/UART/CAN",
-      "DO-178C"
+      "embedded systems",
+      "UAV",
+      "GCS",
+      "systems engineering"
+    ]
+  },
+  {
+    "company": "ADASI",
+    "focus_area": "UAV guidance, navigation and control",
+    "roles_or_projects": "Senior Engineer - Guidance Navigation and Control",
+    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Guidance-Navigation-and-Control-Abu/733529722/",
+    "section": "related",
+    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Guidance-Navigation-and-Control-Abu/733529722/",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-12-16",
+    "experience": "10+ years",
+    "tags": [
+      "GNC",
+      "embedded",
+      "Python",
+      "UAV",
+      "control systems"
+    ]
+  },
+  {
+    "company": "ADASI",
+    "focus_area": "Robotics guidance, navigation and control",
+    "roles_or_projects": "Robotics Engineer (Guidance, Navigation, and Control) II",
+    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Robotics-Engineer-%28Guidance%2C-Navigation%2C-and-Control%29-II-Abu/733059222/",
+    "section": "related",
+    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Robotics-Engineer-%28Guidance%2C-Navigation%2C-and-Control%29-II-Abu/733059222/",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-12-04",
+    "experience": "8+ years",
+    "tags": [
+      "GNC",
+      "embedded",
+      "Python",
+      "autonomous systems"
+    ]
+  },
+  {
+    "company": "ADASI",
+    "focus_area": "UAV avionics systems",
+    "roles_or_projects": "Senior Systems Engineer - Avionics",
+    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Systems-Engineer-Avionics-Abu/733717722/",
+    "section": "related",
+    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Systems-Engineer-Avionics-Abu/733717722/",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-12-14",
+    "experience": "15+ years",
+    "tags": [
+      "avionics",
+      "UAV",
+      "defense",
+      "systems engineering"
+    ]
+  },
+  {
+    "company": "ADASI",
+    "focus_area": "UAV payload systems (EOTS/EW/Radar)",
+    "roles_or_projects": "Senior Systems Engineer - EOTS/EW/Radar",
+    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Systems-Engineer-EOTSEWRadar-Abu/733715622/",
+    "section": "related",
+    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Systems-Engineer-EOTSEWRadar-Abu/733715622/",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-12-14",
+    "experience": "15+ years",
+    "tags": [
+      "EOTS",
+      "EW",
+      "radar",
+      "UAV",
+      "systems engineering"
+    ]
+  },
+  {
+    "company": "POWERTECH",
+    "focus_area": "Defence mechatronics and embedded controls",
+    "roles_or_projects": "Senior Engineer Mechatronics",
+    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Mechatronics/733731022/",
+    "section": "related",
+    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Mechatronics/733731022/",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-12-17",
+    "experience": "5-8 years",
+    "tags": [
+      "mechatronics",
+      "embedded controls",
+      "robotics"
+    ]
+  },
+  {
+    "company": "Technology Innovation Institute",
+    "focus_area": "Civil aerial robotics, fixed-wing flight control",
+    "roles_or_projects": "Researcher Fixed Wings",
+    "website_or_linkedin": "https://talent.tii.ae/job/Researcher-Fixed-Wings/732570922/",
+    "section": "related",
+    "posting_url": "https://talent.tii.ae/job/Researcher-Fixed-Wings/732570922/",
+    "location": "United Arab Emirates",
+    "posted": "2026-12-16",
+    "experience": "2+ years",
+    "tags": [
+      "PX4",
+      "Python",
+      "CAN",
+      "fixed-wing",
+      "aerial robotics"
     ]
   },
   {
     "company": "ADASI",
     "focus_area": "Unmanned systems, aerospace embedded software",
+    "roles_or_projects": "Principal Embedded Software Engineer (733532022)",
+    "website_or_linkedin": "https://careers.edgegroup.ae/",
+    "section": "watch"
+  },
+  {
+    "company": "ADASI",
+    "focus_area": "Unmanned systems, aerospace embedded software",
     "roles_or_projects": "Principal Embedded Software Engineer (733532222)",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Embedded-Software-Engineer-Abu/733532222/",
-    "section": "open",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Embedded-Software-Engineer-Abu/733532222/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-06",
-    "experience": "5-7+ years",
-    "tags": [
-      "C/C++",
-      "RTOS",
-      "FreeRTOS",
-      "SPI/I2C/UART/CAN",
-      "DO-178C"
-    ]
+    "website_or_linkedin": "https://careers.edgegroup.ae/",
+    "section": "watch"
   },
   {
     "company": "ADASI",
@@ -56,19 +155,8 @@
     "company": "ADASI",
     "focus_area": "Unmanned systems, aerospace embedded software",
     "roles_or_projects": "Senior Embedded Software Engineer (733531522)",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733531522/",
-    "section": "open",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733531522/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-06",
-    "experience": "5-7+ years",
-    "tags": [
-      "C/C++",
-      "RTOS",
-      "FreeRTOS",
-      "SPI/I2C/UART/CAN",
-      "DO-178C"
-    ]
+    "website_or_linkedin": "https://careers.edgegroup.ae/",
+    "section": "watch"
   },
   {
     "company": "Advanced Concepts",
@@ -199,19 +287,8 @@
     "company": "EDGE Group",
     "focus_area": "Aerospace and UAV embedded software",
     "roles_or_projects": "Senior Embedded Software Engineer (733531822)",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733531822/",
-    "section": "open",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733531822/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-06",
-    "experience": "5-7+ years",
-    "tags": [
-      "C/C++",
-      "RTOS",
-      "FreeRTOS",
-      "SPI/I2C/UART/CAN",
-      "DO-178C"
-    ]
+    "website_or_linkedin": "https://careers.edgegroup.ae/",
+    "section": "watch"
   },
   {
     "company": "EDGE Group",
@@ -235,19 +312,8 @@
     "company": "EDGE Group",
     "focus_area": "Aerospace and UAV embedded software",
     "roles_or_projects": "Senior Embedded Software Engineer (733532422)",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733532422/",
-    "section": "open",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733532422/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-06",
-    "experience": "5-7+ years",
-    "tags": [
-      "C/C++",
-      "RTOS",
-      "FreeRTOS",
-      "SPI/I2C/UART/CAN",
-      "DO-178C"
-    ]
+    "website_or_linkedin": "https://careers.edgegroup.ae/",
+    "section": "watch"
   },
   {
     "company": "HALCON",
@@ -484,9 +550,9 @@
     "company": "ADASI",
     "focus_area": "Unmanned systems (UAV/UGV/USV) embedded and application software",
     "roles_or_projects": "Senior Embedded Software Engineer (733565322)",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/EDGE/733565322/",
+    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733565322/",
     "section": "open",
-    "posting_url": "https://careers.edgegroup.ae/job/EDGE/733565322/",
+    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733565322/",
     "location": "Abu Dhabi, UAE",
     "posted": "2026-12-17",
     "experience": "10-15 years",
@@ -518,16 +584,62 @@
     "company": "ADASI",
     "focus_area": "UAV test equipment",
     "roles_or_projects": "Senior System Engineer - Test Equipment Development",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-System-Engineer-Test-Equipment-Development-Abu/733615022/",
-    "section": "related",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-System-Engineer-Test-Equipment-Development-Abu/733615022/",
+    "website_or_linkedin": "https://careers.edgegroup.ae/",
+    "section": "watch"
+  },
+  {
+    "company": "HALCON",
+    "focus_area": "Defence and aerospace firmware",
+    "roles_or_projects": "Senior Engineer-Firmware (733540122)",
+    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Firmware-Abu/733540122/",
+    "section": "open",
+    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Firmware-Abu/733540122/",
     "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-02",
+    "posted": "2026-12-22",
+    "experience": "10 years",
+    "tags": [
+      "firmware",
+      "FPGA",
+      "embedded",
+      "UART",
+      "CAN"
+    ]
+  },
+  {
+    "company": "ADASI",
+    "focus_area": "UAV ground control station embedded software",
+    "roles_or_projects": "Senior Software Engineer - UAV Ground Control Station (GCS)",
+    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Software-Engineer-UAV-Ground-Control-Station-%28GCS%29-Abu/733487222/",
+    "section": "open",
+    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Software-Engineer-UAV-Ground-Control-Station-%28GCS%29-Abu/733487222/",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-12-16",
     "experience": "10+ years",
     "tags": [
-      "ATE",
-      "HIL",
-      "UAV"
+      "C/C++",
+      "embedded",
+      "FreeRTOS",
+      "DO-178C",
+      "UAV",
+      "GCS"
+    ]
+  },
+  {
+    "company": "Halian",
+    "focus_area": "UAV guidance, navigation and control software",
+    "roles_or_projects": "Senior Guidance and Control Engineer (m/f/d)",
+    "website_or_linkedin": "https://www.halian.com/jobs/senior-guidance-and-control-engineer-556782",
+    "section": "open",
+    "posting_url": "https://www.halian.com/jobs/senior-guidance-and-control-engineer-556782",
+    "location": "Abu Dhabi, UAE",
+    "posted": "2026-11-23",
+    "experience": "7+ years",
+    "tags": [
+      "GNC",
+      "C/C++",
+      "embedded deployment",
+      "UAV",
+      "sensor fusion"
     ]
   },
   {
@@ -615,32 +727,15 @@
     "company": "EDGE Group",
     "focus_area": "Embedded avionics software test",
     "roles_or_projects": "Senior Software Test Engineer (733203522)",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Software-Test-Engineer-Abu/733203522/",
-    "section": "related",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Software-Test-Engineer-Abu/733203522/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-16",
-    "experience": "7+ years",
-    "tags": [
-      "embedded systems",
-      "DO-178C",
-      "test automation"
-    ]
+    "website_or_linkedin": "https://careers.edgegroup.ae/",
+    "section": "watch"
   },
   {
     "company": "EDGE Group",
     "focus_area": "Embedded avionics software test",
     "roles_or_projects": "Senior Software Test Engineer (733532822)",
-    "website_or_linkedin": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Software-Test-Engineer-Abu/733532822/",
-    "section": "related",
-    "posting_url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Software-Test-Engineer-Abu/733532822/",
-    "location": "Abu Dhabi, UAE",
-    "posted": "2026-11-06",
-    "experience": "5+ years",
-    "tags": [
-      "embedded systems",
-      "DO-178C"
-    ]
+    "website_or_linkedin": "https://careers.edgegroup.ae/",
+    "section": "watch"
   },
   {
     "company": "EDGE Group",
